@@ -399,6 +399,7 @@ body.stage-bg-dark .character-card-delete.icon-button {
 }
 
 body.dock-hidden .control-card {
+  animation: none;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
   opacity: 0;
