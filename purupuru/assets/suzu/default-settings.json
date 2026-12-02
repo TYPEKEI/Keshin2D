@@ -2,7 +2,7 @@
   "app": "PuruPuru PNGTuber",
   "type": "purupuru-pngtuber-settings",
   "version": 2,
-  "savedAt": "2026-12-01T09:00:00.000Z",
+  "savedAt": "2026-12-02T02:00:00.000Z",
   "avatarImageSize": {
     "width": 1024,
     "height": 1536
@@ -43,8 +43,8 @@
     "highlightAlphaOnBlink": true,
     "tearLensEnabled": true,
     "tearLensStrength": 100,
-    "tearLensRadiusX": 64,
-    "tearLensRadiusY": 59,
+    "tearLensRadiusX": 58,
+    "tearLensRadiusY": 52,
     "tearLensRotationLeft": 0,
     "tearLensRotationRight": 0,
     "frontHairShadowEnabled": true,
@@ -72,25 +72,25 @@
   "faceCenterSetup": {
     "version": 1,
     "center": {
-      "x": 485.04,
-      "y": 520.08
+      "x": 500,
+      "y": 492
     }
   },
   "eyeSetup": {
     "version": 2,
     "centers": [
       {
-        "x": 388.72,
-        "y": 465.08
+        "x": 413,
+        "y": 450
       },
       {
-        "x": 581.36,
-        "y": 465.08
+        "x": 587,
+        "y": 433
       }
     ],
     "radius": {
-      "x": 45,
-      "y": 39
+      "x": 48,
+      "y": 38
     },
     "rotationLeft": 0,
     "rotationRight": 0
@@ -99,32 +99,32 @@
     "version": 1,
     "anchors": {
       "leftEye": {
-        "x": 388.72,
-        "y": 465.08
+        "x": 413,
+        "y": 450
       },
       "rightEye": {
-        "x": 581.36,
-        "y": 465.08
+        "x": 587,
+        "y": 433
       },
       "nose": {
-        "x": 468.8,
-        "y": 549.92
+        "x": 503,
+        "y": 522
       },
       "mouth": {
-        "x": 491.48,
-        "y": 602.84
+        "x": 501,
+        "y": 555
       },
       "chin": {
-        "x": 485.6,
-        "y": 683.76
+        "x": 500,
+        "y": 630
       }
     }
   },
   "neckPivotSetup": {
     "version": 1,
     "pivot": {
-      "x": 485.04,
-      "y": 738.76
+      "x": 500,
+      "y": 700
     }
   },
   "hairBundleSetup": {
@@ -216,22 +216,22 @@
     "version": 2,
     "points": [
       {
-        "x": 385.72,
-        "y": 457.08
+        "x": 410,
+        "y": 442
       },
       {
-        "x": 578.36,
-        "y": 457.08
+        "x": 584,
+        "y": 425
       }
     ],
     "subPoints": [
       {
-        "x": 396.72,
-        "y": 471.08
+        "x": 421,
+        "y": 456
       },
       {
-        "x": 589.36,
-        "y": 471.08
+        "x": 595,
+        "y": 439
       }
     ],
     "size": 20,
@@ -1850,8 +1850,8 @@
       "highlightAlphaOnBlink": true,
       "tearLensEnabled": true,
       "tearLensStrength": 100,
-      "tearLensRadiusX": 64,
-      "tearLensRadiusY": 59,
+      "tearLensRadiusX": 58,
+      "tearLensRadiusY": 52,
       "tearLensRotationLeft": 0,
       "tearLensRotationRight": 0,
       "frontHairShadowEnabled": true,
